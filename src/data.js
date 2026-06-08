@@ -1,0 +1,72 @@
+export const shopMapping = {
+  // --- Anchor Tenants ---
+  'jcp': { name: 'JCPenney', scale: 2, offset: { x: 1.5, z: 2 }  },
+  'belk': { name: 'Belk Department Store', scale: 1.2, offset: { x: -1.5, z: 2.5 }  },
+  'bealls': { name: 'Bealls', scale: 1.2, offset: { x: 0, z: 2 }  },
+  'kmart': { name: 'Kmart', scale: 1.5 },
+  'amc': { name: 'Кинотеатр\nAMC', scale: 1.2, offset: { x: 0, z: 2.5 }  },
+  'sears': { name: 'Sears', scale: 1.4, offset: { x: 0, z: 2 }  },
+
+  // --- Service and Special Rooms ---
+  'maint': { name: 'Лента', scale: 1.2, offset: { x: 0.1, z: -0.4 }  },
+  'restroom': { name: 'WC', scale: 2, offset: { x: 0, z: 0.4 }  },
+  'mgmt': { name: 'Администрация\nТЦ', scale: 0.6, offset: { x: 0.35, z: 0.7 }  },
+  'PF': { name: 'Фитнес-клуб\nPlanet Fitness', scale: 0.8, offset: { x: 0, z: 4 }  },
+
+  // --- Kiosks / Islands ---
+  'lotK1': { name: 'COFFEE\nLIKE', offset: { x: 0, z: 0.4 }  },
+  'lotK2': { name: 'Sunlight', offset: { x: 0, z: 0.15 }  },
+  'lotK3': { name: 'Феникс', offset: { x: 0, z: 0.15 }  },
+  'lotK4': { name: 'O\'Juvi', offset: { x: 0, z: 0.15 }  },
+  'lotK5': { name: 'Eyfel', offset: { x: 0, z: 0.15 }  },
+  'lotK6': { name: 'Rafam', offset: { x: 0, z: 0.15 }  },
+  'lotK7': { name: 'Faina', offset: { x: 0, z: 0.15 }  },
+
+  // --- Shops (Purple Lots / Purple Zone) ---
+  'lot01': { name: 'Apple Store', scale: 1.5, offset: { x: 0, z: 0.5 } },
+  'lot02': 'Starbucks',
+  'lot03': { name: 'Zara', scale: 1.5, offset: { x: 0, z: 0.25 } },
+  'lot04': { name: 'H&M', scale: 1.5, offset: { x: 0, z: 0.5 } },
+  'lot05': { name: 'Вкусвилл', scale: 1.25, offset: { x: 0, z: 0.25 } },
+  'lot07': { name: 'Yves Rocher', offset: { x: 0, z: 0.15 }  },
+  'lot08': { name: 'Буше', scale: 1.25, offset: { x: -0.5, z: 0.5 }  },
+  'lot09': { name: 'МТС', offset: { x: -0.2, z: 0.35 }  },
+  'lot10': { name: 'iPort', offset: { x: -0.2, z: 0.35 }  },
+  'lot11': { name: 'SELA', offset: { x: -0.2, z: 0.35 }  },
+  'lot12': { name: 'New\nYorker', offset: { x: 0, z: 0.25 }  },
+  'lot14': { name: 'Modi', scale: 1.4, offset: { x: 0, z: 1.2 }  },
+  'lot15': { name: 'LC\nWaikiki', scale: 0.6, offset: { x: -0.3, z: 0.2 } },
+  'lot16': { name: 'Gloria\nJeans', scale: 0.8, offset: { x: -1.1, z: -0.2 } },
+  'lot17': { name: 'O\'STIN', scale: 1.75, offset: { x: 0, z: 0.25 }  },
+  'lot18': { name: 'Befree', scale: 1.85, offset: { x: 0, z: 0.35 }  },
+  'lot19': { name: 'Zarina', scale: 1.85, offset: { x: 0, z: 0.35 }  },
+  'lot20': { name: 'ЛЭТУАЛЬ', scale: 1.65, offset: { x: 0, z: 0.35 }  },
+  'lot21': { name: 'Спортмастер', scale: 1.15, offset: { x: 0, z: 0.25 }  },
+
+  // --- Shops (Green Lots / Green Zone) ---
+  'lot30': { name: 'Fissman', scale: 1.4, offset: { x: 0, z: 0.6 } },
+  'lot30a': { name: 'Kuchenland\nHome', scale: 1.4, offset: { x: 0, z: 0.6 } },
+  'lot31': { name: 'Читай\nгород', scale: 1.5, offset: { x: 0, z: 0.65 }  },
+  'lot32': { name: 'М.Видео', offset: { x: -0.5, z: -1.4 } },
+  'lot33a': 'Эльдорадо',
+  'lot33b': { name: 'DNS', scale: 1.75, offset: { x: 0, z: 0.65 }  },
+  'lot34': { name: 'Samsung', scale: 1.15, offset: { x: 0.2, z: 0 }  },
+  'lot35': { name: 'Xiaomi', offset: { x: -0.05, z: 0.2 }  },
+  'lot36': { name: 're:Store', offset: { x: 1, z: 1.6 } },
+  'lot37': { name: 'Tezenis', scale: 1.15, offset: { x: -0.35, z: 0.1 } },
+  'lot39': { name: 'Intimissimi', scale: 1.3, offset: { x: 0.35, z: 0 } },
+  'lot40': { name: 'Calzedonia', scale: 1.65},
+  'lot41': { name: 'Lush', scale: 2, offset: { x: 0, z: 0.35 } },
+  'lot42': { name: 'Рив Гош', scale: 1.25 },
+  'lot42a': { name: 'Sokolov', scale: 1.5, offset: { x: 0.3, z: 0.2 } },
+
+  // --- Shops and Food Court (Orange Lots / Orange Zone) ---
+  'lot54': { name: 'KFC', scale: 2.5, offset: { x: 0, z: 0.45 } },
+  'lot55': { name: 'Вкусно — и точка', scale: 1.65, offset: { x: 0, z: 0.75 } },
+  'lot56': { name: 'Burger\nKing', scale: 1.65, offset: { x: 0, z: 0.95 } },
+  'lot57': { name: 'Теремок', scale: 1.45, offset: { x: 0, z: 0.45 } },
+  'lot58': { name: 'Крошка\nКартошка', scale: 1.25, offset: { x: 0, z: 0.5 } },
+  'lot59': { name: 'Cinnabon', scale: 1.1, offset: { x: 0.3, z: 0 } },
+  'lot60': { name: 'Шоколадница', offset: { x: 0, z: 0.65 } },
+  'lot61': { name: 'Додо\nПицца', scale: 1.45, offset: { x: 0, z: 0.65 } },
+};

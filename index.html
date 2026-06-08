@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карта ТЦ</title>
+  
+  <link rel="stylesheet" href="./css/styles.css">
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.169.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.169.0/examples/jsm/",
+        "troika-three-text": "https://esm.sh/troika-three-text@0.49.0?external=three"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <div id="ui">
+    <button id="toggleModeBtn">Режим: 3D</button>
+  </div>
+
+  <div id="info-panel">
+    <div class="info-header">
+      <h3 style="margin: 0;">Информация</h3>
+      <button id="close-info-btn" class="close-btn">&times;</button>
+    </div>
+    
+    <p><strong>ID:</strong> <span id="info-id">-</span></p>
+    <p><strong>Название:</strong> <span id="info-name">-</span></p>
+    <p><strong>Позиция:</strong> <span id="info-pos">-</span></p>
+  </div>
+
+  <canvas id="map-canvas"></canvas>
+
+  <script type="module" src="./src/main.js"></script>
+
+</body>
+</html>
